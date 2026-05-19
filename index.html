@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Weather</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-rotator" aria-hidden="true">
+      <div class="bg"></div>
+    </div>
+    <main class="dashboard">
+      <header>
+        <h1>Local Weather</h1>
+        <p><span id="updated" class="updated">Finding your location...</span></p>
+      </header>
+
+      <section class="weather-grid">
+        <article class="current-weather card">
+          <h2>Current</h2>
+          <div class="current-value" id="currentTemp">--</div>
+          <div class="current-details">
+            <div><strong>Wind:</strong> <span id="currentWind">--</span></div>
+            <div><strong>Gust:</strong> <span id="currentGust">--</span></div>
+          </div>
+          <div class="current-details">
+            <div><strong>Condition:</strong> <span id="currentCondition">--</span></div>
+            <div><strong>UV Index:</strong> <span id="uvIndex">--</span></div>
+          </div>
+        </article>
+
+        <article class="forecast-summary card">
+          <h2>Daily Forecast</h2>
+          <div class="summary-row"><strong>High:</strong> <span id="highTemp">--</span></div>
+          <div class="summary-row"><strong>Low:</strong> <span id="lowTemp">--</span></div>
+          <div class="summary-row"><strong>Rain chance:</strong> <span id="rainChance">--</span></div>
+          <div class="summary-row"><strong>AQI:</strong> <span id="airQuality">--</span></div>
+        </article>
+
+        <article class="rain-detail card">
+          <h2>Rain Timing</h2>
+          <p id="rainTiming">--</p>
+        </article>
+
+        <article class="alerts-detail card">
+          <h2>NWS Inclement Weather</h2>
+          <div id="nwsAlerts" class="alerts-list">--</div>
+        </article>
+      </section>
+
+      <section class="forecast-list card">
+        <h2>Next Days</h2>
+        <div id="forecastCards" class="forecast-cards"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
